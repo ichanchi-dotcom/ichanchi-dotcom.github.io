@@ -1,37 +1,11 @@
 <!DOCTYPE html>
-<!-- Els símbols que hi ha davant signifiquen comentari de html.
-Són destinats a humans-->
-<!-- html significa hiperText Markup Language, llenguatge de marques
-de hipertext. L'hipertext va més enlla del text, els enllaços, les imatges,
-els microfons, la cámera, els videos-->
 <html lang="ca">
-  <!-- Aquí posem la llengua que utilitzarem dintre del text, "ca" vol dir Català,
-  "en" vol dir Anglès, i "es" vol dir Español, "fr" és Francès i "de" Alemany.-->
-  
 <head>
-  <!-- Tots els codis html tenen dues parts, el head i el body.
-  el head conte informació per l'ordinador i el body informació
-  per la persona que està llegint. -->
   <meta charset="UTF-8">
-  <!-- Meta vol dir metainformació que vol dir informació sobre la 
-  informació. Charset significa character set o conjunt de caràcters,
-  UTF-8 es un conjunt de caracters que es diu Unicode i inclou més d'un 
-  milió de caràcters com la ç, ñ, els accents, les dièresi, els caràcters 
-  xinesos o àrabs-->
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title> Web de Valeria</title>
-  <!--Aquest title és el títol de la pestanya de la pàgina web-->
+  <title>Plantilla Web Pompeu</title>
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
-  <!-- La metainformació anterior indica que el viewport o la zona visible
-  a la pantalla es veu el seu contingut o content ="width=device-width
-  la amplada que veiem es igual a la amplada del dispositiu, s'adapta a
-  qualsevol pantalla com la del mobil, la del cinema, una tableta, un portatil,
-  una televisió...-->
   <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" rel="stylesheet">
-  <!--Les dues línies que comencen amb link són molt importants perquè linkan o uneixen la biblioteca bootstrap
-  i la biblioteca font-awesome. Aquestes biblioteques són css que significa cascade style sheets o fulls de d'estil
-  en cascada. La biblioteca bootstrap permet els menus desplegables i els logos i la biblioteca fon-awesome permet
-  els icones davant del menus.
   <style>
     /* 1. Submenús en mode fosc */
     body[data-bs-theme="dark"] .dropdown-menu {
@@ -93,7 +67,7 @@ els microfons, la cámera, els videos-->
       <!-- 5. Logo i text -->
       <a class="navbar-brand d-flex align-items-center" href="#">
         <img src="logo.png" alt="Logo" class="logo rounded-circle me-2">
-        <span class="fw-bold">Web de VALERIA</span>
+        <span class="fw-bold">Web d'alumne</span>
       </a>
 
       <!-- Botó menú mòbil -->
@@ -107,21 +81,23 @@ els microfons, la cámera, els videos-->
           <!-- Projecte 1 -->
           <li class="nav-item dropdown">
             <a class="nav-link dropdown-toggle" href="#" id="proj1Dropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
-              <i class="fa-solid fa-diagram-project me-1"></i> Projecte cares
+              <i class="fa-solid fa-diagram-project me-1"></i> Projecte 1
             </a>
             <ul class="dropdown-menu" aria-labelledby="proj1Dropdown">
-              <li><a class="dropdown-item" href="https://ichanchi-dotcom.github.io/cara1/"><i class="fa-solid fa-code me-1"></i> Cara 1</a></li>
-              <li><a class="dropdown-item" href="https://ichanchi-dotcom.github.io/cara2/"><i class="fa-solid fa-database me-1"></i> Cara 2</a></li>
+              <li><a class="dropdown-item" href="#"><i class="fa-solid fa-code me-1"></i> Projecte 1.1</a></li>
+              <li><a class="dropdown-item" href="#"><i class="fa-solid fa-database me-1"></i> Projecte 1.2</a></li>
             </ul>
           </li>
           <!-- Projecte 2 -->
           <li class="nav-item dropdown">
             <a class="nav-link dropdown-toggle" href="#" id="proj2Dropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
-              <i class="fa-solid fa-folder-open me-1"></i> Projecte 2
+              <i class="fa-solid fa-folder-open me-1"></i> Projecte Cares
             </a>
             <ul class="dropdown-menu" aria-labelledby="proj2Dropdown">
-              <li><a class="dropdown-item" href="#"><i class="fa-solid fa-chart-line me-1"></i> Projecte 2.1</a></li>
-              <li><a class="dropdown-item" href="#"><i class="fa-solid fa-cogs me-1"></i> Projecte 2.2</a></li>
+              <li><a class="dropdown-item" href="https://mmoukhtapompeu.github.io/cara1"><i class="fa-regular fa-face-meh me-1"></i> Cara 1</a></li>
+              <li><a class="dropdown-item" href="https://mmoukhtapompeu.github.io/cara4"><i class="fa-regular fa-grin-tongue me-1"></i> Cara 4 </a></li> 
+               <li><a class="dropdown-item" href="https://mmoukhtapompeu.github.io/cara5"><i class="fa-solid fa-face-grin-tongue me-1"></i> Cara 5</a></li>
+              <li><a class="dropdown-item" href="https://mmoukhtapompeu.github.io/cara6"><i class="fa-rgeular fa-face-meh-blank me-1"></i> Cara 6 </a></li>
             </ul>
           </li>
         </ul>
@@ -134,13 +110,9 @@ els microfons, la cámera, els videos-->
   <!-- Contingut -->
   <main class="container py-5">
     <h1 class="display-5 fw-bold mb-4">Benvinguts als Projectes</h1>
-    <p class="lead">Soc Valeria de 4rt ESO de l<a href="">'Institut Pompeu Fabr</a>.</p>
-    </p>El primer que farem es crear un compte a <a href="https://editor.p5js.org/">editor de p5js</a>amb el compte de l'institut</p>
-    </p>Crearem un objecte,com per exemple una cara en l'editor anterior i es guardara automaticament i el trobare sota el meu nom en "my sketches"</p>
-    </p>Si a l'arxiu es diu "cara 1"crearé una carpeta anomenada cara1 i dintre copiaré 3 arxius que estan a l'editor de p5,que s'anomenen index .html, styles.css i sketch.js i tindré la cara a la meva web /cara1</p>
-</p>Al project li direm "projecte cares"i al projecte 1.1 li direm "cara1"</p>
-    Aquesta és una plantilla web amb menú desplegable, icones Font Awesome, mode clar i fosc, i disseny responsiu per mòbil i ordinador utilitzant Bootstrap 5.3.8. Aquest és el punt de partida per editar tot i fer projectes amb el professor Francesc Pérez.</p>
+    <p class="lead">Aquesta és una plantilla web amb menú desplegable, icones Font Awesome, mode clar i fosc, i disseny responsiu per mòbil i ordinador utilitzant Bootstrap 5.3.8. Aquest és el punt de partida per editar tot i fer projectes amb el professor Francesc Pérez.</p>
   </main>
+
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
   <script>
     // Mode clar/fosc amb canvi d'icona
